@@ -48,3 +48,9 @@
 - [제품과 시스템 설계](docs/design.md)
 - [1차 A/B 테스트와 2차 2×2 실험](docs/experiments.md)
 - [근거 자료와 공개 범위](docs/sources.md)
+
+### 코드와 실행 결과
+
+개발 전 지표 설계 검증입니다. 가상 이벤트로 중복 클릭, 미노출 클릭, 이후 세션 클릭의 제외 여부를 확인합니다.
+
+[실행 방법과 그래프](reproduce/) · [Python](reproduce/run.py) · [출력](reproduce/result.txt) · [SQL](reproduce/metric.sql)
